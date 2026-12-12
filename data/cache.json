@@ -1,6 +1,6 @@
 {
   "user_stats_rogerio-jose-gastao": {
-    "timestamp": 1797050985.387337,
+    "timestamp": 1797083847.3969145,
     "ttl": 3600,
     "value": {
       "public_repos": 9,
@@ -158,7 +158,7 @@
     ]
   },
   "followers_rogerio-jose-gastao_100": {
-    "timestamp": 1797050986.515416,
+    "timestamp": 1797083848.4325645,
     "ttl": 3600,
     "value": [
       {
@@ -174,10 +174,10 @@
         "html_url": "https://github.com/horaciomanuel26"
       },
       {
-        "login": "Nai64",
-        "name": "nai",
-        "avatar_url": "https://avatars.githubusercontent.com/u/122532548?u=6b59792cb49b4587cc61470deea929148f9b07a5&v=4",
-        "html_url": "https://github.com/Nai64"
+        "login": "iamhoshino",
+        "name": "Hoshino",
+        "avatar_url": "https://avatars.githubusercontent.com/u/122532548?v=4",
+        "html_url": "https://github.com/iamhoshino"
       },
       {
         "login": "0Darkn",
@@ -296,7 +296,7 @@
     ]
   },
   "repos_rogerio-jose-gastao_100": {
-    "timestamp": 1797050985.9447203,
+    "timestamp": 1797083847.8730211,
     "ttl": 3600,
     "value": [
       {
