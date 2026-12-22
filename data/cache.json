@@ -1,6 +1,6 @@
 {
   "user_stats_rogerio-jose-gastao": {
-    "timestamp": 1797920081.8420703,
+    "timestamp": 1797945189.004045,
     "ttl": 3600,
     "value": {
       "public_repos": 9,
@@ -158,15 +158,9 @@
     ]
   },
   "followers_rogerio-jose-gastao_100": {
-    "timestamp": 1797920082.8842812,
+    "timestamp": 1797945190.1673133,
     "ttl": 3600,
     "value": [
-      {
-        "login": "kpopdev",
-        "name": "Kyla",
-        "avatar_url": "https://avatars.githubusercontent.com/u/28566705?u=f9d7bc81896a62cd52997f2f6b575d575297d878&v=4",
-        "html_url": "https://github.com/kpopdev"
-      },
       {
         "login": "horaciomanuel26",
         "name": "Hor\u00e1cio Manuel",
@@ -296,7 +290,7 @@
     ]
   },
   "repos_rogerio-jose-gastao_100": {
-    "timestamp": 1797920082.264572,
+    "timestamp": 1797945189.4560466,
     "ttl": 3600,
     "value": [
       {
