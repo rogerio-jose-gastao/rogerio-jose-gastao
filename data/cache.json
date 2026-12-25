@@ -1,6 +1,6 @@
 {
   "user_stats_rogerio-jose-gastao": {
-    "timestamp": 1798223653.0235312,
+    "timestamp": 1798237142.765834,
     "ttl": 3600,
     "value": {
       "public_repos": 9,
@@ -158,7 +158,7 @@
     ]
   },
   "followers_rogerio-jose-gastao_100": {
-    "timestamp": 1798223653.867914,
+    "timestamp": 1798237143.7308197,
     "ttl": 3600,
     "value": [
       {
@@ -235,8 +235,8 @@
       },
       {
         "login": "hu8813",
-        "name": "h\u00fcseyin kaya aydin",
-        "avatar_url": "https://avatars.githubusercontent.com/u/38990435?u=d187f13ae8cf88478febf2b6672189b685a9c2bf&v=4",
+        "name": "hu8813",
+        "avatar_url": "https://avatars.githubusercontent.com/u/38990435?v=4",
         "html_url": "https://github.com/hu8813"
       },
       {
@@ -290,7 +290,7 @@
     ]
   },
   "repos_rogerio-jose-gastao_100": {
-    "timestamp": 1798223653.3912308,
+    "timestamp": 1798237143.3081608,
     "ttl": 3600,
     "value": [
       {
