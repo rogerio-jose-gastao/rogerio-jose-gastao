@@ -1,6 +1,6 @@
 {
   "user_stats_rogerio-jose-gastao": {
-    "timestamp": 1798237142.765834,
+    "timestamp": 1798257235.9895303,
     "ttl": 3600,
     "value": {
       "public_repos": 9,
@@ -158,7 +158,7 @@
     ]
   },
   "followers_rogerio-jose-gastao_100": {
-    "timestamp": 1798237143.7308197,
+    "timestamp": 1798257236.8631318,
     "ttl": 3600,
     "value": [
       {
@@ -182,7 +182,7 @@
       {
         "login": "Seif-01",
         "name": "Seif",
-        "avatar_url": "https://avatars.githubusercontent.com/u/117954932?u=f50dbcc5a1604972ffdc81654d82519e318003c1&v=4",
+        "avatar_url": "https://avatars.githubusercontent.com/u/117954932?u=83b3bbe64cdf4747a07470ae934ff9f9716284ed&v=4",
         "html_url": "https://github.com/Seif-01"
       },
       {
@@ -290,7 +290,7 @@
     ]
   },
   "repos_rogerio-jose-gastao_100": {
-    "timestamp": 1798237143.3081608,
+    "timestamp": 1798257236.268307,
     "ttl": 3600,
     "value": [
       {
